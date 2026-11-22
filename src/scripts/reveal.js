@@ -73,20 +73,11 @@ function initHeroParallax() {
   };
 }
 
-function initKenBurns() {
-  const img = document.querySelector('[data-hero-img]');
-  if (!img || prefersReducedMotion()) return;
-
-  const target = img instanceof HTMLImageElement ? img : img.querySelector('img');
-  target?.classList.add('ken-burns-active');
-}
-
 export function initMotion() {
   if (prefersReducedMotion()) {
     document.documentElement.classList.add('reduce-motion');
   }
 
   initReveal();
-  initKenBurns();
   return initHeroParallax();
 }

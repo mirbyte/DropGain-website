@@ -41,7 +41,6 @@ const repoUrl = 'https://github.com/mirbyte/DropGain';
               loading="eager"
               widths={[800, 1200, 1600]}
               sizes="(min-width: 960px) 55vw, 100vw"
-              data-hero-img
             />
           </div>
         </div>
@@ -144,21 +143,6 @@ const repoUrl = 'https://github.com/mirbyte/DropGain';
   .hero-img-wrap :global(img) {
     width: 100%;
     display: block;
-  }
-
-  :global(img.ken-burns-active) {
-    animation: ken-burns 28s ease-in-out infinite alternate;
-  }
-
-  @keyframes ken-burns {
-    from { transform: scale(1); }
-    to { transform: scale(1.04); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    :global(img.ken-burns-active) {
-      animation: none;
-    }
   }
 
   .meter-card {
