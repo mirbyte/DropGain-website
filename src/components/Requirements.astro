@@ -1,36 +1,36 @@
 ---
 const packagedSetup = [
-  { name: 'Windows build', note: 'Run DropGain.exe from the packaged release folder (release/DropGain/ via python build.py, or a published release).' },
+  { name: 'Windows build', note: 'Run DropGain.exe from the packaged release folder.' },
   {
     name: 'FFmpeg / ffprobe',
-    note: 'Shipped in the app bin/ folder — no PATH install required for the packaged build.',
+    note: 'Shipped in the app bin/ folder. No PATH install for the packaged build.',
   },
   {
     name: 'FabFilter Pro-L 2 (VST3) or LoudMax',
-    note: 'Only for limiter-assisted mode. Drop LoudMax into plugins/ next to the exe (or use a system VST3 folder), or install Pro-L 2. Analysis and clean-gain render work without a limiter.',
+    note: 'Only for limiter-assisted mode. LoudMax in plugins/ next to the exe, or Pro-L 2. Analysis and clean gain work without a limiter.',
   },
 ];
 
 const sourceSetup = [
   {
     name: 'Python 3 with Tkinter',
-    note: 'customtkinter, numpy, scipy, pyloudnorm, mutagen, pedalboard, Pillow, cryptography. macOS users may need python-tk.',
+    note: 'Install from requirements.txt. macOS may need python-tk.',
   },
   {
     name: 'FFmpeg / ffprobe',
-    note: 'On PATH, or in a bin/ folder next to the app (same layout as the packaged build).',
+    note: 'On PATH, or in a bin/ folder next to the app.',
   },
   {
     name: 'Clone and run',
-    note: 'pip install -r requirements.txt, then launch main.pyw on Windows or python3 main.py on macOS/Linux.',
+    note: 'pip install -r requirements.txt, then main.pyw on Windows or python3 main.py on macOS/Linux.',
   },
   {
     name: 'Limiter VST3',
-    note: 'Limiter-assisted mode needs LoudMax or Pro-L 2. Use a native VST3 on macOS/Linux. Analysis and clean-gain render work without one.',
+    note: 'LoudMax or Pro-L 2 for limiter-assisted mode. Native VST3 on macOS/Linux.',
   },
   {
     name: 'Validate in Preferences',
-    note: 'Check Limiter / System before batch render (limiter engine detection and toolchain).',
+    note: 'Check Limiter / System before a batch render.',
   },
 ];
 ---
@@ -41,8 +41,8 @@ const sourceSetup = [
       <p class="section-label">Setup</p>
       <h2>Packaged Windows build or from source</h2>
       <p class="lead">
-        Prefer the packaged build on Windows. FFmpeg ships with the exe; limiter-assisted mode still needs a VST3.
-        From-source install works across Windows, macOS, and Linux once dependencies are installed and FFmpeg is on PATH or in <code>bin/</code>.
+        On Windows, use the packaged build. FFmpeg ships with the exe. Limiter-assisted mode still needs a VST3.
+        From source, install dependencies and put FFmpeg on PATH or in <code>bin/</code>.
       </p>
     </div>
     <div class="card-grid card-grid-2">
@@ -78,8 +78,7 @@ const sourceSetup = [
       <p class="callout-warn-title">Disable playback auto gain before loading <code>_DG</code> exports</p>
       <p class="callout-warn-body">
         Required in Rekordbox, Serato, TRAKTOR, VirtualDJ, and similar software.
-        Auto gain will fight the levels DropGain baked in.
-        Engine DJ standalone players generally have no playback auto gain, so pre-leveled <code>_DG</code> files are usually fine there.
+        Engine DJ standalone players generally have no playback auto gain.
       </p>
     </div>
   </div>

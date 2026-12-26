@@ -2,15 +2,15 @@
 const limitations = [
   {
     title: 'Active development',
-    body: 'Bugs are still possible. Behavior, defaults, and edge cases will change. Always try on a copy of your library first.',
+    body: 'Bugs, defaults, and edge cases can still change. Try a copy of your library first.',
   },
   {
     title: 'Windows tested; long tracks',
-    body: 'Tested on Windows by the author. Analysis and render load each file fully into memory; tracks longer than about 10 minutes may hang, use high RAM, or crash.',
+    body: 'Tested on Windows. Each file loads fully into memory; tracks over about 10 minutes may hang or crash.',
   },
   {
-    title: 'Pro-L 2 or LoudMax for limiter mode',
-    body: 'Limiter-assisted processing requires either FabFilter Pro-L 2 (VST3) or LoudMax (free). Analysis and clean-gain render work without a limiter plugin.',
+    title: 'Limiter plugin for limiter mode',
+    body: 'Limiter-assisted needs Pro-L 2 or LoudMax. Analysis and clean gain work without either.',
   },
   {
     title: 'UI still evolving',
@@ -24,10 +24,6 @@ const limitations = [
     <div class="section-header reveal">
       <p class="section-label">Current limitations</p>
       <h2>What to expect right now</h2>
-      <p class="lead">
-        DropGain is a work in progress. A packaged Windows build is available; macOS and Linux may work from source but are untested.
-        Validate results on a library copy before trusting a full batch.
-      </p>
     </div>
     <div class="card-grid card-grid-2">
       {

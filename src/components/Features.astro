@@ -2,42 +2,42 @@
 const features = [
   {
     title: 'Section-based targeting',
-    body: 'Measures the loudest sliding window (default 20 s / 5 s hop), not whole-file average or playback-time trim.',
+    body: 'Loudest sliding window (default 20 s / 5 s hop), not the whole-file average.',
     icon: 'waveform',
   },
   {
     title: 'True-peak ceiling',
-    body: 'Default -1.0 dBTP. When level and peak conflict, gain is reduced or limiter-assisted processing applies.',
+    body: 'Default -1.0 dBTP. Gain drops or limiter-assisted mode runs when level and peak conflict.',
     icon: 'peak',
   },
   {
     title: 'Clean gain or limiter-assisted',
-    body: 'Linear gain when the ceiling allows. FabFilter Pro-L 2 or LoudMax with a capped max reduction when peak control is needed.',
+    body: 'Linear gain when the ceiling allows. Pro-L 2 or LoudMax when peaks need control.',
     icon: 'limiter',
   },
   {
     title: 'Library analysis',
-    body: 'Recursive scan with programme and section LUFS, dBTP, sample peak, suggested gain, projections, and processing action per row.',
+    body: 'Recursive scan: section LUFS, dBTP, suggested gain, and processing action per track.',
     icon: 'analyze',
   },
   {
     title: '_DG outputs',
-    body: 'Non-destructive copies beside sources or under a separate root. Preserve format, force AIFF/MP3, or decode MP3 to AIFF. Loudness-normalization tags are stripped; other metadata is kept.',
+    body: 'Copies beside the source or under another root. Loudness tags stripped; other metadata kept.',
     icon: 'output',
   },
   {
     title: 'Library Tuning',
-    body: 'Profile your library and get a recommended loudness target from its loudest-section distribution and peak headroom.',
+    body: 'Recommended loudness target from your library\'s loudest-section levels and peak headroom.',
     icon: 'tune',
   },
   {
     title: 'Verification',
-    body: 'Post-render re-measurement, loudness tags stripped, optional CSV report and session log.',
+    body: 'Re-measures after render. Optional CSV report and session log.',
     icon: 'verify',
   },
   {
     title: 'Bass-aware treatment',
-    body: 'Measure 30-100 Hz energy in the loudest LUFS window, then apply a configurable level trim or low-end EQ cut across the file.',
+    body: '30-100 Hz energy in the loudest window, then a level trim or low-end EQ cut.',
     icon: 'bass',
   },
 ];
@@ -52,7 +52,7 @@ const features = [
         The only automated loudness tool in the world that isn't stuck on presets.
       </p>
       <p class="lead">
-        Set your own analysis window, LUFS band, ceiling, gain mode, bass treatment, and output routing.
+        Set the analysis window, LUFS band, ceiling, gain mode, bass treatment, and output routing.
       </p>
       <p class="features-validation">
         LUFS / true-peak checked against Youlean Loudness Meter 2 and iZotope Insight 2.
