@@ -12,6 +12,10 @@ const siteRepo = 'https://github.com/mirbyte/DropGain-website';
     <p class="text-small text-muted">
       © {year} mirbyte · <a href={`${appRepo}/blob/main/LICENSE`}>AGPL-3.0</a>
     </p>
+    <p class="footer-origin text-small text-muted">
+      <img src="/eu-flag.svg" alt="" width="24" height="16" />
+      Developed in the EU
+    </p>
     <ul class="footer-links">
       <li><a href={appRepo} target="_blank" rel="noopener noreferrer">App repo</a></li>
       <li><a href={siteRepo} target="_blank" rel="noopener noreferrer">Site repo</a></li>
@@ -54,6 +58,18 @@ const siteRepo = 'https://github.com/mirbyte/DropGain-website';
 
   .footer-inner p a:hover {
     color: var(--accent);
+  }
+
+  .footer-origin {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .footer-origin img {
+    width: 1.5rem;
+    height: auto;
+    flex-shrink: 0;
   }
 
   .footer-links {
